@@ -1,0 +1,2 @@
+# Welcome to the official Wiki for Helpful Snap Blocks!!
+**Helpful Snap Blocks!**, a collection of working custom Snap! blocks, created by IsaiahTSE, are made and set to make programming in Harvard's Snap! easier with more statements, and helpful booleans!
