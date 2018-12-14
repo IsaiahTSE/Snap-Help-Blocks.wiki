@@ -1,0 +1,3 @@
+![](https://github.com/IsaiahTSE/Snap-Help-Blocks/blob/master/Wiki%20Assets/Message%20Name%20script%20pic.png?raw=true)
+
+The first block in the collection. This C shaped block is used like a forever block, but it is used in a special way. The blocks inside of it will only run forever **IF** the statement boolean is true. It will still run in the forever loop, but will only actually run while the boolean is true
